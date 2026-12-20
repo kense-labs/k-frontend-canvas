@@ -1,7 +1,7 @@
 namespace frontend_canvas;
 
 import std;
-import .internal.core;
+import .internal.frontend_canvas_core;
 
 struct Canvas2D {
     width:      i64 = 300,
@@ -27,7 +27,7 @@ fn draw_path(c: Canvas2D&, vertices: i64, stroke_w: i64, closed: bool) -> DrawRe
     if c.width <= 0 || c.height <= 0 || stroke_w <= 0 {
         return DrawResult { ok: false, rc: 1, draw_calls: c.draw_calls, .. };
     }
-    if vertices < core::min_vertices(closed) {
+    if vertices < frontend_canvas_core::min_vertices(closed) {
         return DrawResult { ok: false, rc: 2, draw_calls: c.draw_calls, .. };
     }
     let segments = if closed { vertices } else { vertices - 1 };

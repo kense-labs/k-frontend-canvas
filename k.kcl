@@ -1,6 +1,6 @@
 package {
     name = "frontend_canvas"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1354 K 画布绘制接口 (用户界面 / 浏览器应用)"
