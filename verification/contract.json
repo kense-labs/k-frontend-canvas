@@ -1,0 +1,8 @@
+{
+  "scope": "HTML5 2D 画布路径绘制与裁剪状态机，校验画布非零尺寸、路径顶点下限并统计绘制命令数。",
+  "domain": "画布宽高、顶点数、闭合标志与线宽共 48 组画布路径绘制验证。",
+  "mutant": [
+    "    let segments = if closed { vertices } else { vertices - 1 };",
+    "    let segments = vertices - 1;"
+  ]
+}
