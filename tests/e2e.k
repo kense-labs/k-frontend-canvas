@@ -12,5 +12,12 @@ fn main() {
 
     let open = frontend_canvas::draw_path(c, 3, 1, false);
     assert(open.ok && open.segments == 2);
+    assert(frontend_canvas::canvas_diagnostic(0) == "ok");
+    assert(frontend_canvas::canvas_diagnostic(1) == "zero_canvas_surface");
+    assert(frontend_canvas::canvas_diagnostic(2) == "insufficient_path_vertices");
+    assert(frontend_canvas::canvas_diagnostic(99) == "unknown_error");
+    var cov_s_1 = frontend_canvas::Canvas2D { width: 0, height: 100, draw_calls: 0 };
+    let cov_r_1 = frontend_canvas::draw_path(cov_s_1, 4, 2, true);
+    assert(!cov_r_1.ok && cov_r_1.rc == 1);
     print("E2E OK");
 }
