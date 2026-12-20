@@ -1,6 +1,6 @@
 # k-frontend-canvas
 
-K1354 · 画布绘制接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1354 · 画布绘制接口 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 HTML5 2D 画布路径绘制与裁剪状态机，校验画布非零尺寸、路径顶点下限并统计绘制命令数。
 
@@ -11,7 +11,7 @@ HTML5 2D 画布路径绘制与裁剪状态机，校验画布非零尺寸、路�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import frontend_canvas;`：
 
 ```sh
-k add kense-labs/k-frontend-canvas --version "^0.1.0"
+k add kense-labs/k-frontend-canvas --version "^0.1.1"
 k lock
 k audit
 ```
