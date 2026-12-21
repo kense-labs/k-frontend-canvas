@@ -16,14 +16,14 @@ struct DrawResult {
     draw_calls: i64  = 0,
 }
 
-fn canvas_diagnostic(rc: i64) -> const u8[:] {
+inline fn canvas_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "zero_canvas_surface"; }
     if rc == 2 { return "insufficient_path_vertices"; }
     return "unknown_error";
 }
 
-fn draw_path(c: Canvas2D&, vertices: i64, stroke_w: i64, closed: bool) -> DrawResult {
+inline fn draw_path(c: Canvas2D&, vertices: i64, stroke_w: i64, closed: bool) -> DrawResult {
     if c.width <= 0 || c.height <= 0 || stroke_w <= 0 {
         return DrawResult { ok: false, rc: 1, draw_calls: c.draw_calls, .. };
     }
